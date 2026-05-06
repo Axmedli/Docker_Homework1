@@ -1,0 +1,13 @@
+{
+    "hello":"Hello",
+    "enableDarkmode":"Enable Darkmode",
+    "disableDarkmode":"Disable Darkmode",
+    "search":"Search for any product...",
+    "navbar": {
+        "brand": "MyApp",
+        "home": "Home",
+        "login": "Login",
+        "profile": "Profile",
+        "logout": "Logout"
+    }
+}

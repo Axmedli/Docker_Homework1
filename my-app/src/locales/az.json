@@ -1,0 +1,13 @@
+{
+    "hello":"Salam",
+    "enableDarkmode":"Darkmodu yandır",
+    "disableDarkmode":"Darkmodu söndür",
+    "search":"İstənilən məhsulu axtarın..",
+    "navbar": {
+        "brand": "MənimApp",
+        "home": "Ana səhifə",
+        "login": "Daxil ol",
+        "profile": "Profil",
+        "logout": "Çıxış"
+    }
+}
